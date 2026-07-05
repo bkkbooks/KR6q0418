@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR6q0418/j/v1/juan/0
 seq: 0
 front:
-  text: 雪關禪師語録總目卷一住博山語録卷二住鼓山語録住虎跑語録卷三住妙行語録住瀛山語録附各剎法語卷四答問禪淨發隱歸雲夜話示禪人卷五拈古卷六拈頌頌古卷七禪鏡語附禪鏡偈卷八文賦記序題跋疏說卷九啓尺牘卷十尺牘卷十一偈卷十二偈頌贊詩卷十三詩歌雜著塔銘行傳雪關禪師語録總目終
-  hash: sha256:99b82e3cf455a1336ba393e8e0c6763db7ec6bacad99d7f9ffefc0be7eb18fed
+  text: 雪關禪師語錄總目卷一住博山語錄卷二住鼓山語錄住虎跑語錄卷三住妙行語錄住瀛山語錄附各剎法語卷四答問禪淨發隱歸雲夜話示禪人卷五拈古卷六拈頌頌古卷七禪鏡語附禪鏡偈卷八文賦記序題跋疏說卷九啟尺牘卷十尺牘卷十一偈卷十二偈頌贊詩卷十三詩歌雜著塔銘行傳雪關禪師語錄總目終
+  hash: sha256:3559095e0891181f5d0bbc9eec503903129f6399e39a4b2ac828e9a9b910a9ca
   markers:
   - {type: 其他, offset: 0, content: 總目, id: KR6q0418_J_000-mulu-1, level: '1'}
 body:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J27/J27nB198.xml
     old_id: J27nB198
-hash: sha256:c4d186a8edf82b2768b6c98819c05c0d3e81753bb4b3daa350d51b54d2f604ad
+hash: sha256:66305cdda3459b1b7fd0b141f3853ab09fc4a12a5f6821ba6829884ad8ef98f4
