@@ -1,10 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0418/j/v1/juan/0
 seq: 0
 front:
-  text: 雪關禪師語録總目卷一住博山語録卷二住鼓山語録住虎跑語録卷三住妙行語録住瀛山語録附各剎法語卷四答問禪淨發隱歸雲夜話示禪人卷五拈古卷六拈頌頌古卷七禪鏡語附禪鏡偈卷八文賦記序題跋疏説卷九啓尺牘卷十尺牘卷十一偈卷十二偈頌贊詩卷十三詩歌雜著塔銘行傳雪關禪師語録總目終
-  hash: sha256:165d35db3a134411719647b987b1f3789b567c89b813621de8a079aa7bb6f47e
+  text: 雪關禪師語錄總目卷一住博山語錄卷二住鼓山語錄住虎跑語錄卷三住妙行語錄住瀛山語錄附各剎法語卷四答問禪淨發隱歸雲夜話示禪人卷五拈古卷六拈頌頌古卷七禪鏡語附禪鏡偈卷八文賦記序題跋疏說卷九啟尺牘卷十尺牘卷十一偈卷十二偈頌贊詩卷十三詩歌雜著塔銘行傳雪關禪師語錄總目終
+  hash: sha256:3559095e0891181f5d0bbc9eec503903129f6399e39a4b2ac828e9a9b910a9ca
   markers:
-  - {type: 其他, offset: 0, content: 總目, id: KR6q0418_J_000-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 總目, id: KR6q0418_J_000-mulu-1, level: '1', mulu_type: 其他}
 body:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J27/J27nB198.xml
     old_id: J27nB198
-hash: sha256:4ec09cfd0783383b842e27977da3efb0ca0bc3087b65157475b6ca6420045c7f
+hash: sha256:8b3006b0b71474e820667b628e4512fc2ffdacb7c9e98cd1c91951bbbae7a95b

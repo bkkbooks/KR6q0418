@@ -8,7 +8,7 @@ body:
   hash: sha256:83ba628c6d6f738df3345ca7e46cc2ea47657040a920e2df785d0cb866b1253f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 雪關禪師語錄卷之一, id: KR6q0418_J_001-juan-start, juan_n: '001', jhead: 雪關禪師語錄卷之一}
-  - {type: 其他, offset: 12, content: 信州博山語錄, id: KR6q0418_J_001-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 12, content: 信州博山語錄, id: KR6q0418_J_001-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11446, content: 雪關禪師語錄卷之一終, id: KR6q0418_J_001-juan-end, juan_n: '001', jhead: 雪關禪師語錄卷之一終}
 metadata:
   title: 雪關禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J27/J27nB198.xml
     old_id: J27nB198
-hash: sha256:fe7059beb28515a46e3f855fabc8307b70b83045ec14ed1e564fa2337d5e9299
+hash: sha256:6c1be8c8417919e3eae3708e1f2df1a30f6154f2b4ccfa36897ba3e04a57269b

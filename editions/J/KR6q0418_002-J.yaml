@@ -8,8 +8,8 @@ body:
   hash: sha256:1692dd1a7ff3508fe37e55556609f39f28b46a84f03cc1cd69431e7349c8e4b5
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 雪關禪師語錄卷之二, id: KR6q0418_J_002-juan-start, juan_n: '002', jhead: 雪關禪師語錄卷之二}
-  - {type: 其他, offset: 14, content: 鼓山語錄, id: KR6q0418_J_002-mulu-1, level: '1'}
-  - {type: 其他, offset: 5991, content: 杭州虎跑語錄, id: KR6q0418_J_002-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 14, content: 鼓山語錄, id: KR6q0418_J_002-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5991, content: 杭州虎跑語錄, id: KR6q0418_J_002-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 14047, content: 雪關禪師語錄卷之二終, id: KR6q0418_J_002-juan-end, juan_n: '002', jhead: 雪關禪師語錄卷之二終}
 metadata:
   title: 雪關禪師語錄
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J27/J27nB198.xml
     old_id: J27nB198
-hash: sha256:ac814207657e3186461e9dc95a21cc36d06922aef4cc773747b04114fd5b7471
+hash: sha256:68dc7f16929084641853f01904616fd9b318f66640f2a28353d99efca68dcd1b
